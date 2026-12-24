@@ -6,7 +6,7 @@ import type { Holding } from "./index";
 // (sent to the address but not yet pocketed). Amounts come back in raw
 // (1 XNO = 10^30 raw), so sums stay in BigInt until the final conversion.
 
-const RPC_URL = process.env.NANO_RPC_URL ?? "https://rpc.nano.to";
+const RPC_URL = process.env.NANO_RPC_URL ?? "https://node.somenano.com/proxy";
 
 const ALPHABET = "13456789abcdefghijkmnopqrstuwxyz";
 const ADDRESS = /^(nano_|xrb_)[13][13456789abcdefghijkmnopqrstuwxyz]{59}$/;
